@@ -4,8 +4,7 @@
  */
 package io.carvetrace.sdk.adapter.jdbc;
 
-import static org.junit.jupiter.api.Assertions.*;
-
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import io.carvetrace.protocol.event.EventHash;
 import io.carvetrace.sdk.persistence.ChainHead;
 import java.util.concurrent.CountDownLatch;
