@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package io.carvetrace.sdk.adapter.jdbc;
+package com.carvetrace.sdk.adapter.jdbc;
 
-import io.carvetrace.protocol.event.EventHash;
-import io.carvetrace.sdk.persistence.ChainHead;
-import io.carvetrace.sdk.persistence.ChainHeadStore;
+import com.carvetrace.protocol.event.EventHash;
+import com.carvetrace.sdk.persistence.ChainHead;
+import com.carvetrace.sdk.persistence.ChainHeadStore;
 import java.io.UncheckedIOException;
 import java.sql.Connection;
 import java.sql.PreparedStatement;

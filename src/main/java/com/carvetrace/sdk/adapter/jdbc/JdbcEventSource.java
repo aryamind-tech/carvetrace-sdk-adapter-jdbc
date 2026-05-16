@@ -2,9 +2,9 @@
  * Copyright (c) 2026 Aryamind SARL
  * Licensed under the Apache License, Version 2.0
  */
-package io.carvetrace.sdk.adapter.jdbc;
+package com.carvetrace.sdk.adapter.jdbc;
 
-import io.carvetrace.sdk.adapter.EventSource;
+import com.carvetrace.sdk.adapter.EventSource;
 import java.nio.charset.StandardCharsets;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
